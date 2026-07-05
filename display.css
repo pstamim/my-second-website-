@@ -1,0 +1,17 @@
+article{
+    background-color: rgb(130, 155, 141);
+}
+#second-article{
+   /* display: none; */
+   /* visibility: hidden; */
+}
+h3{
+    text-align: center;
+}
+span{
+    color: brown;
+    display: block;
+    weidth: 250px;
+    height:  50px;
+    border: 2px solid red;
+}
